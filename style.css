@@ -1,0 +1,105 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #f9f6f1;
+  color: #2d2a26;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #c2b8a3;
+  padding-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-style: italic;
+  font-size: 1rem;
+  color: #5c5548;
+}
+
+main {
+  max-width: 700px;
+  margin: auto;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.teaser {
+  margin-bottom: 30px;
+}
+
+.teaser h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #c2b8a3;
+}
+
+.teaser ul {
+  list-style: none;
+}
+
+.teaser li {
+  padding: 6px 0;
+  font-style: italic;
+}
+
+.signup {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.signup h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.signup form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.signup input[type="email"] {
+  padding: 8px;
+  font-family: 'Georgia', serif;
+  border: 1px solid #c2b8a3;
+  border-radius: 3px;
+}
+
+.signup button {
+  background-color: #5c5548;
+  color: #fff;
+  padding: 8px 14px;
+  border: none;
+  font-family: 'Georgia', serif;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.signup button:hover {
+  background-color: #403c34;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  margin-top: 50px;
+  color: #5c5548;
+}
